@@ -36,6 +36,14 @@
 
 更多项目与代码，欢迎访问我的 [GitHub 主页](https://github.com/danjuanyang)。
 
+---
+<div align="center">
+<!-- 添加动态数据卡片 -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danjuanyang&theme=radical" width="33%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=danjuanyang&theme=radical" width="33%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=danjuanyang&theme=radical" width="33%" />
+</div>
+
 ## GitHub 数据面板
 
 <div align="center">
