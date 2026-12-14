@@ -49,16 +49,16 @@
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=danjuanyang&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&title_color=39FF14&icon_color=A78BFA&text_color=C9D1D9&bg_color=0,0,0,0" alt="GitHub Stats" width="48%"/>
-<img src="https://github-readme-streak-stats.demolab.com?user=danjuanyang&hide_border=true&theme=transparent&ring=39FF14&fire=FF6B35&currStreakLabel=39FF14&sideLabels=A78BFA&dates=C9D1D9&background=0,0,0,0" alt="GitHub Streak" width="48%"/>
+<img src="https://github-readme-streak-stats.demolab.com?user=danjuanyang&hide_border=true&theme=transparent&ring=39FF14&fire=FF6B35&currStreakLabel=39FF14&sideLabels=A78BFA&dates=C9D1D9&background=0,0,0,0" alt="" width="48%"/>
 
 <br/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=danjuanyang&layout=compact&hide_border=true&theme=transparent&title_color=39FF14&text_color=C9D1D9&bg_color=0,0,0,0" alt="Top Languages" width="48%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=danjuanyang&hide_border=true&theme=react-dark&bg_color=0D1117&color=C9D1D9&line=39FF14&point=A78BFA&area=true" alt="Activity Graph" width="48%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=danjuanyang&hide_border=true&theme=react-dark&bg_color=0D1117&color=C9D1D9&line=39FF14&point=A78BFA&area=true"width="48%"/>
 
 <br/>
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=danjuanyang&theme=darkhub&no-frame=true&row=1&column=7&margin-w=15)](https://github.com/danjuanyang)
+[![](https://github-profile-trophy.vercel.app/?username=danjuanyang&theme=darkhub&no-frame=true&row=1&column=7&margin-w=15)](https://github.com/danjuanyang)
 
 </div>
 
