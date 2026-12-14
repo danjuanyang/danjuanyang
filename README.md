@@ -58,8 +58,6 @@
 
 <br/>
 
-[![](https://github-profile-trophy.vercel.app/?username=danjuanyang&theme=darkhub&no-frame=true&row=1&column=7&margin-w=15)](https://github.com/danjuanyang)
-
 </div>
 
 ## 联系方式
