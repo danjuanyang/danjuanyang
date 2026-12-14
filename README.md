@@ -33,7 +33,7 @@
 ## 精选项目
 
 - **[lx-music-web-remote](https://github.com/danjuanyang/lx-music-web-remote)**&#8203; — 基于 LX Music 桌面版开放 API 的 Web 端远程控制与歌词展示界面（Vue）
-
+- **[bill-insight](https://github.com/danjuanyang/bill-insight)**&#8203; -一款把微信支付账单和支付宝账单丢进来，本地解析、本地出图的对账程序
 更多项目与代码，欢迎访问我的 [GitHub 主页](https://github.com/danjuanyang)。
 
 ---
